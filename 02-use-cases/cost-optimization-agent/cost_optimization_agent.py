@@ -17,7 +17,7 @@ from tools.cost_explorer_tools import (
 from tools.budget_tools import get_all_budgets
 
 # Configuration - can be overridden via environment variables
-MODEL_ID = os.getenv("MODEL_ID", "us.anthropic.claude-3-5-sonnet-20241022-v2:0")
+MODEL_ID = os.getenv("MODEL_ID", "us.anthropic.claude-sonnet-4-5-20250929-v1:0")
 
 # Configure logging
 logging.basicConfig(level=logging.INFO)
